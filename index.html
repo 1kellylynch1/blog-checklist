@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Dell.com Blog Optimization Checklist - Presentation Format</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @media print {
+            body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.4;
+            color: #323130;
+            background: #ffffff;
+            padding: 32px;
+            max-width: none;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            font-weight: 600;
+            color: #0078d4;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+            color: #605e5c;
+            font-weight: 400;
+        }
+
+        .intro {
+            background: #f3f2f1;
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 32px;
+            text-align: center;
+            border-left: 4px solid #0078d4;
+        }
+
+        .intro p {
+            font-size: 16px;
+            color: #323130;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+
+        .column {
+            background: #ffffff;
+            border: 1px solid #e1dfdd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .column-header {
+            padding: 24px;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .must-have .column-header {
+            background: #0078d4;
+        }
+
+        .best-practice .column-header {
+            background: #737373;
+        }
+
+        .column-header h2 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .column-subtitle {
+            font-size: 14px;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+
+        .priority-badge {
+            background: #d13438;
+            color: #ffffff;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 8px;
+            border-radius: 12px;
+            margin-left: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .checklist-items {
+            padding: 24px;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            padding: 16px;
+            background: #faf9f8;
+            border-radius: 6px;
+            border: 1px solid #edebe9;
+        }
+
+        .checklist-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid #0078d4;
+            border-radius: 3px;
+            margin-right: 12px;
+            margin-top: 2px;
+            flex-shrink: 0;
+            background: #ffffff;
+        }
+
+        .item-content {
+            flex: 1;
+        }
+
+        .item-title {
+            font-weight: 600;
+            color: #323130;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+
+        .item-description {
+            color: #605e5c;
+            font-size: 13px;
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .ai-helper {
+            background: #0078d4;
+            color: #ffffff;
+            padding: 6px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .footer {
+            margin-top: 32px;
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid #e1dfdd;
+        }
+
+        .footer p {
+            font-size: 14px;
+            color: #605e5c;
+        }
+
+        .impact-note {
+            background: #fff4ce;
+            border: 1px solid #ffcc02;
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        .impact-note p {
+            color: #323130;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        /* PowerPoint-friendly adjustments */
+        @media (max-width: 1024px) {
+            .columns {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            
+            body {
+                padding: 24px;
+            }
+        }
+
+        /* Ensure clean screenshot boundaries */
+        .container {
+            border: 1px solid #e1dfdd;
+            border-radius: 8px;
+            padding: 24px;
+            background: #ffffff;
+            max-width: 1200px;
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Dell.com Blog Optimization Checklist</h1>
+            <p class="subtitle">Making your content discoverable by humans AND AI</p>
+        </div>
+
+        <div class="intro">
+            <p><strong>Start with MUST HAVES</strong> - they deliver 80% of the results with 20% of the effort. These ensure your blog will be found by search engines, AI assistants, and real people.</p>
+        </div>
+
+        <div class="impact-note">
+            <p>⚡ Focus on the left column first - these 6 items have the highest impact on discoverability</p>
+        </div>
+
+        <div class="columns">
+            <div class="column must-have">
+                <div class="column-header">
+                    <h2>MUST HAVES <span class="priority-badge">Essential</span></h2>
+                    <div class="column-subtitle">Do these 6 items first</div>
+                </div>
+                <div class="checklist-items">
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Choose ONE specific problem your blog solves</div>
+                            <div class="item-description">Don't write about "marketing tips" - write about "how to write email subject lines that get opened."</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Write a compelling, action-oriented headline</div>
+                            <div class="item-description">Good: "5 Ways to Reduce Cloud Costs in 2025" Bad: "Thoughts on Cloud Spending"</div>
+                            <div class="ai-helper">🤖 Ask AI: "Write 10 headlines for [your topic]"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Add a tl;dr (too long; didn't read) summary box at the top</div>
+                            <div class="item-description">3-4 bullet points of key takeaways. This becomes Google's featured snippet.</div>
+                            <div class="ai-helper">🤖 Ask AI: "Create a 4-point TL;DR summary"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Use clear subheadings every 2-3 paragraphs</div>
+                            <div class="item-description">Make them descriptive: "How to Set Up Automated Backups" not "Setup Process"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Include real examples or case studies</div>
+                            <div class="item-description">Show HOW it worked for a real customer or situation, don't just say "this works."</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">End with clear next steps</div>
+                            <div class="item-description">Tell readers exactly what to do: download something, contact someone, try a tool.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column best-practice">
+                <div class="column-header">
+                    <h2>BEST PRACTICES</h2>
+                    <div class="column-subtitle">High-performing blogs include these</div>
+                </div>
+                <div class="checklist-items">
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Research what people actually search for</div>
+                            <div class="item-description">Type your topic into Google (see what autocompletes) and ask an LLM what people commonly search for. Use those phrases in your blog.</div>
+                            <div class="ai-helper">🤖 Ask AI: "What questions do people ask about [topic]?"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Use your main topic phrase 3-5 times naturally</div>
+                            <div class="item-description">If writing about "API security," use that phrase in headline, first paragraph, subheading, and conclusion.</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Include an FAQ section (3-5 questions)</div>
+                            <div class="item-description">Use natural questions: "How long does X take?" not "Duration of X"</div>
+                            <div class="ai-helper">🤖 Ask AI: "5 common questions about [topic]?"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Use tables for comparisons or data</div>
+                            <div class="item-description">Google and AI love structured data. They need to be plain text tables or dressed up with HTML for readability.</div>
+                            <div class="ai-helper">🤖 Ask AI: "Convert this data into an HTML table"</div>
+                        </div>
+                    </div>
+
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="item-content">
+                            <div class="item-title">Break complex processes into numbered steps</div>
+                            <div class="item-description">"Step 1: Do this, Step 2: Do that" format. AI assistants frequently reference step-by-step content.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Questions?</strong> Reach out to Kelly.Lynch@dell.com | <strong>AI prompts work with:</strong> any LLM (Jasper preferred, the only option if you include proprietary info)</p>
+        </div>
+    </div>
+</body>
+</html>
